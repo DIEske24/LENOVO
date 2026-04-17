@@ -1,0 +1,42 @@
+@import url('https://fonts.bunny.net/css?family=dm+serif+display:400&family=manrope:400,500,600,700,800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --app-bg-1: #fff9ef;
+        --app-bg-2: #edf7ff;
+        --app-ink: #0f172a;
+    }
+
+    body {
+        color: var(--app-ink);
+        font-family: "Manrope", sans-serif;
+        background:
+            radial-gradient(1100px 600px at 0% -15%, #ffe6b8 0%, transparent 60%),
+            radial-gradient(900px 540px at 100% -20%, #bfdbfe 0%, transparent 55%),
+            linear-gradient(180deg, var(--app-bg-1) 0%, var(--app-bg-2) 100%);
+        min-height: 100vh;
+    }
+}
+
+@layer components {
+    .display-heading {
+        font-family: "DM Serif Display", serif;
+        letter-spacing: 0.01em;
+    }
+
+    .surface {
+        @apply rounded-2xl border border-white/80 bg-white/80 shadow-xl shadow-slate-900/5 backdrop-blur;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2;
+    }
+
+    .btn-soft {
+        @apply inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-slate-300 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-offset-2;
+    }
+}
